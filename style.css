@@ -1,0 +1,284 @@
+body{
+    background-color: #f4f4;
+}
+/* Global */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    width: 80%;
+    height: 100%;
+    margin: auto;
+}
+/* header */
+header {
+    width: 100%;
+    height: 75px;
+    position: fixed;
+    z-index: 1;
+    top: 0;
+}
+header .container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: bisque;
+}
+header ul{
+    display: flex;
+    list-style: none;
+    gap: 20px;
+    font-size: 18px;
+}
+header a {
+    text-decoration: none;
+    color: #000000;
+    text-transform: capitalize;
+}
+header a:hover {
+    background-color: #cccccc;
+    font-weight: bold;
+}
+
+/* hero section */
+#hero-section {
+    height: 350px;
+    margin-top: 175px;
+    padding: 20px;
+}
+#hero-section .container{
+    background: url('https://media.istockphoto.com/id/1169414361/photo/regional-african-food.jpg?s=2048x2048&w=is&k=20&c=tTs9emfXj92V4L9WSbV9W8XDfLN9zyo3u2kBHoLSQgA=') no-repeat -500px -500px;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+#hero-section h1{
+    color: black;
+    line-height: 1.6;
+    text-shadow: 2px 2px 8px rgba(254, 254, 254, 0.8);
+}
+#hero-section p{
+    color: black;
+    font-size: 18px;
+    text-shadow: 2px 2px 8px rgba(254, 254, 254, 0.8);
+}
+.btn {
+    margin-top: 30px;
+    padding: 10px 20px;
+    color: darkcyan;
+    border: none;
+    background-color: blanchedalmond;
+    border-radius: 4px;
+}
+.btn:hover {
+    cursor: pointer;
+    color: blanchedalmond;
+    background-color: darkcyan;
+}
+/* Menu section */
+#menu {
+    margin-top: 90px;
+}
+.Menus {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+.Menu {
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+/* about section */
+#about {
+    margin-top: 90px;
+}
+#about .container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+.image {
+    grid-row: span 2;
+}
+.About-Us {
+    background-color: #ffffff;
+    border-radius: 5px;
+    padding-top: 20px;
+    padding-right: 40px;
+    padding-left: 40px;
+}
+.About-Us p{
+    font-size: 16px;
+}
+
+/* contact section */
+#contact {
+    margin-top: 90px;
+}
+#contact .container{
+    width: 100%;
+    max-width: 500px;
+    background: white;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+label {
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #333;
+}
+input, textarea {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 16px;
+    transition: 0.3s ease;
+}
+input:focus, textarea:focus {
+    outline: none;
+    border-color: #ff7b00;
+    box-shadow: 0 0 5px rgba(255, 123, 0, 0.4);
+}
+
+/* footer */
+footer .container{
+    padding: 20px;
+    color: black;
+    margin-top: 20px;
+    background-color: rgb(162, 98, 98);
+    text-align: center;
+}
+
+/* Responsive design */
+
+/* Small tablets and large phones (portrait, ≤768px) */
+@media (max-width: 768px) {
+
+  /* HEADER */
+  header .container {
+    flex-direction: column;
+    justify-content: center;
+    height: auto;
+    padding: 15px 0;
+  }
+
+  header ul {
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+  }
+
+  header li {
+    padding: 5px 0;
+  }
+
+  /* HERO SECTION */
+  #hero-section {
+    margin-top: 130px;
+    height: auto;
+    padding: 40px 10px;
+  }
+
+  #hero-section .container {
+    background-position: center;
+    background-size: cover;
+    padding: 40px 10px;
+  }
+
+  #hero-section h1 {
+    font-size: 24px;
+    line-height: 1.4;
+  }
+
+  #hero-section p {
+    font-size: 16px;
+  }
+
+  .btn {
+    font-size: 14px;
+    padding: 8px 16px;
+  }
+
+  /* MENU SECTION */
+  .Menus {
+    grid-template-columns: 1fr; /* one column on smaller screens */
+  }
+
+  .Menu img {
+    width: 100%;
+    height: auto;
+  }
+
+  /* ABOUT SECTION */
+  #about .container {
+    grid-template-columns: 1fr; /* stack image and text */
+  }
+
+  .image img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+  }
+
+  .About-Us {
+    padding: 20px;
+    text-align: center;
+  }
+
+  /* CONTACT SECTION */
+  #contact .container {
+    width: 90%;
+    padding: 30px;
+  }
+
+  input, textarea {
+    width: 100%;
+  }
+
+  /* FOOTER */
+  footer .container {
+    padding: 15px;
+    font-size: 14px;
+  }
+}
+
+/* Very small screens (phones ≤480px) */
+@media (max-width: 480px) {
+
+  header h1 {
+    font-size: 20px;
+  }
+
+  header ul {
+    font-size: 14px;
+  }
+
+  #hero-section h1 {
+    font-size: 20px;
+  }
+
+  #hero-section p {
+    font-size: 14px;
+  }
+
+  .btn {
+    font-size: 13px;
+  }
+
+  .About-Us p {
+    font-size: 14px;
+  }
+
+  footer .container {
+    font-size: 13px;
+  }
+}
